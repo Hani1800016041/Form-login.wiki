@@ -9,11 +9,18 @@
 
 3. 
 ![1](https://user-images.githubusercontent.com/62321785/87082746-abe2d600-c255-11ea-9b67-78ad52a6fbec.png)
+
+4.
 ![2](https://user-images.githubusercontent.com/62321785/87082760-b00ef380-c255-11ea-8920-c159750938be.png)
+
+5. 
 ![3](https://user-images.githubusercontent.com/62321785/87082769-b2714d80-c255-11ea-8bfc-f5bfcc80da5c.png)
+
+6. 
 ![4](https://user-images.githubusercontent.com/62321785/87082784-b7ce9800-c255-11ea-8a50-fbe9d559db9f.png)
 
-
+7. 
+![gambar](https://user-images.githubusercontent.com/62321785/87084680-d4200400-c258-11ea-96d3-5f1d260a1b36.png)
 ![6](https://user-images.githubusercontent.com/62321785/87082795-bbfab580-c255-11ea-8b2c-3c930fdd1d83.png)
 
 ![gambar](https://user-images.githubusercontent.com/62321785/87084436-6d024f80-c258-11ea-82a6-c329fe1d2bca.png)

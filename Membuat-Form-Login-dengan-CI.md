@@ -12,7 +12,7 @@
 ![2](https://user-images.githubusercontent.com/62321785/87082760-b00ef380-c255-11ea-8920-c159750938be.png)
 ![3](https://user-images.githubusercontent.com/62321785/87082769-b2714d80-c255-11ea-8bfc-f5bfcc80da5c.png)
 ![4](https://user-images.githubusercontent.com/62321785/87082784-b7ce9800-c255-11ea-8a50-fbe9d559db9f.png)
-![5](https://user-images.githubusercontent.com/62321785/87082790-ba30f200-c255-11ea-8983-cf5f288fb83c.png)
+
 
 ![6](https://user-images.githubusercontent.com/62321785/87082795-bbfab580-c255-11ea-8b2c-3c930fdd1d83.png)
 

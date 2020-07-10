@@ -90,10 +90,36 @@
 
 
 ![21](https://user-images.githubusercontent.com/62321785/87149333-366d1900-c2da-11ea-8171-8a1d71765e49.png)
+
+22. Untuk memberikan title dengan mengubah bagian title . Kemudian menghapus code pada library dan mengubah template seperti berikut.
+
+![header](https://user-images.githubusercontent.com/62321785/87157931-290b5b00-c2e9-11ea-838d-91661f8ab30e.png)
+
+23. Dan ini adalah hasil runnya
+
 ![23 2](https://user-images.githubusercontent.com/62321785/87149346-3a00a000-c2da-11ea-80a2-6e516214737b.png)
+
+24. Setelah itu adalah pembuatan form register yaitu data pada auth-register.html di copy kedalam register.php . 
+    Kemudian hapus bagian header dan register
+
+![register super baru](https://user-images.githubusercontent.com/62321785/87149220-0aea2e80-c2da-11ea-8418-2a6cfe403ef2.png)
+
+25. Kemudian pada controller , user.php yaitu menambahkan fungsi untuk pemanggilan register
+
+
 ![25](https://user-images.githubusercontent.com/62321785/87149355-3cfb9080-c2da-11ea-97aa-5e857df04dee.png)
+
+26. Dan hasilnya setelah dirun adalah seperti berikut
+
+
 ![26 1](https://user-images.githubusercontent.com/62321785/87149358-3f5dea80-c2da-11ea-96e8-af6a4661ae52.png)
+
+27. Selanjutnya adalah membuat fungsi pada register yaitu untuk menginput ke dalam database
+
 ![27](https://user-images.githubusercontent.com/62321785/87149365-4127ae00-c2da-11ea-8d75-565cc2e6a70e.png)
+
+
+28. 
 ![28](https://user-images.githubusercontent.com/62321785/87149367-42f17180-c2da-11ea-9127-532bc87947f2.png)
 ![29](https://user-images.githubusercontent.com/62321785/87149371-44229e80-c2da-11ea-98e4-170989cd18d3.png)
 ![30](https://user-images.githubusercontent.com/62321785/87149373-4553cb80-c2da-11ea-86ba-8df18092ab27.png)
@@ -101,7 +127,7 @@
 ![32](https://user-images.githubusercontent.com/62321785/87149201-0291f380-c2da-11ea-885f-8a51140f3ea8.png)
 ![33](https://user-images.githubusercontent.com/62321785/87149204-04f44d80-c2da-11ea-9ac0-419e41aad020.png)
 ![login supe baru](https://user-images.githubusercontent.com/62321785/87149210-07ef3e00-c2da-11ea-9bdc-80946980a273.png)
-![register super baru](https://user-images.githubusercontent.com/62321785/87149220-0aea2e80-c2da-11ea-8418-2a6cfe403ef2.png)
+
 
 ![34](https://user-images.githubusercontent.com/62321785/87150677-bb593200-c2dc-11ea-8cfa-24b2b0ebd538.png)
 

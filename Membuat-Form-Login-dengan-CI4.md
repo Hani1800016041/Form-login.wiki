@@ -1,18 +1,29 @@
-# Langkah-Langkah yang dilakukan untuk membuat Form Login dengan CodeIgniter4
+# Form Login dengan CodeIgniter4
+## Langkah-Langkah yang dilakukan untuk membuat Form Login dengan CodeIgniter4
 
-1. Langkah pertama yang dilakukan adalah mendownload CodeIgniter4 dengan link berikut : www.codeigniter.com
+1.Untuk membuat **Form-Login** langkah pertama yang dilakukan adalah mendownload CodeIgniter4 dengan link berikut : **www.codeigniter.com**
+
 ![gambar](https://user-images.githubusercontent.com/62321785/87082346-121b2900-c255-11ea-9d67-bc22ce6edf9f.png)
 
 
-2. Selanjutnya adalah mendownload Bootstrap yang berfungsi untuk mempercantik tampilan dengan link berikut www.getbootstrap.com
+2. Selanjutnya adalah mendownload Bootstrap yang berfungsi untuk mempercantik tampilan dengan link berikut **www.getbootstrap.com**
+
 ![gambar](https://user-images.githubusercontent.com/62321785/87082476-4c84c600-c255-11ea-8419-73e4a549062c.png)
 
-
-![gambar](https://user-images.githubusercontent.com/62321785/87084680-d4200400-c258-11ea-
+3. Selanjutnya adalah setelah selesai mendownload CodeIgniter4, kemudian pindahkan framework terebut ke _disk c => xampp => htdocs_ kemudian rename dengan nama **formlogin_tekweb** kemudian **php spark serve** untuk memasang CodeIgniter.
 
 ![1](https://user-images.githubusercontent.com/62321785/87149235-0e7db580-c2da-11ea-9e97-a3da779ccce4.png)
+
+
+4. Kemudian tuliskan **localhost:8080** untuk mengecek CodeIgniter4.
+
 ![2](https://user-images.githubusercontent.com/62321785/87149239-0faee280-c2da-11ea-815a-30d8a20c87fb.png)
+
+5. Bootstrap yang sudah kita download kemudian pindahkan ke dalam folder **formlogin_tekweb=> public** kemudian buat folder baru template dan pastekan dalam folder template.
+
 ![3](https://user-images.githubusercontent.com/62321785/87149246-1178a600-c2da-11ea-90af-63bcafb2e9c1.png)
+
+6. 
 ![4](https://user-images.githubusercontent.com/62321785/87149252-12a9d300-c2da-11ea-8b7b-c9d56e0cf864.png)
 ![6](https://user-images.githubusercontent.com/62321785/87149259-163d5a00-c2da-11ea-9b4e-2ef0366d55f2.png)
 ![7 1](https://user-images.githubusercontent.com/62321785/87149263-18071d80-c2da-11ea-8911-5b6f2d82e2eb.png)

@@ -114,16 +114,23 @@
 
 ![26 1](https://user-images.githubusercontent.com/62321785/87149358-3f5dea80-c2da-11ea-96e8-af6a4661ae52.png)
 
-27. Selanjutnya adalah membuat fungsi pada register yaitu untuk menginput ke dalam database
+27. Selanjutnya adalah membuat fungsi pada register yaitu pada user.php untuk menginput ke dalam database
 
 ![27](https://user-images.githubusercontent.com/62321785/87149365-4127ae00-c2da-11ea-8d75-565cc2e6a70e.png)
 
 
-28. 
-![28](https://user-images.githubusercontent.com/62321785/87149367-42f17180-c2da-11ea-9127-532bc87947f2.png)
+28. Kemudian pada folder Model membuat file M_user.php dan kodingnya sebagai berikut
+
 ![29](https://user-images.githubusercontent.com/62321785/87149371-44229e80-c2da-11ea-98e4-170989cd18d3.png)
+
+29. Selanjutnya membuat koding validasi
+
 ![30](https://user-images.githubusercontent.com/62321785/87149373-4553cb80-c2da-11ea-86ba-8df18092ab27.png)
+
+30. Pada koneksi.php adalah untuk menyambungkan kedatabase
+
 ![31](https://user-images.githubusercontent.com/62321785/87149377-4684f880-c2da-11ea-9d31-5476fe6e00ae.png)
+
 ![32](https://user-images.githubusercontent.com/62321785/87149201-0291f380-c2da-11ea-885f-8a51140f3ea8.png)
 ![33](https://user-images.githubusercontent.com/62321785/87149204-04f44d80-c2da-11ea-9ac0-419e41aad020.png)
 ![login supe baru](https://user-images.githubusercontent.com/62321785/87149210-07ef3e00-c2da-11ea-9bdc-80946980a273.png)

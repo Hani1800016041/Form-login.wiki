@@ -7,32 +7,37 @@
 2. Selanjutnya adalah mendownload Bootstrap yang berfungsi untuk mempercantik tampilan dengan link berikut www.getbootstrap.com
 ![gambar](https://user-images.githubusercontent.com/62321785/87082476-4c84c600-c255-11ea-8419-73e4a549062c.png)
 
-3. 
-![1](https://user-images.githubusercontent.com/62321785/87082746-abe2d600-c255-11ea-9b67-78ad52a6fbec.png)
 
-4.
-![2](https://user-images.githubusercontent.com/62321785/87082760-b00ef380-c255-11ea-8920-c159750938be.png)
+![gambar](https://user-images.githubusercontent.com/62321785/87084680-d4200400-c258-11ea-
 
-5. 
-![3](https://user-images.githubusercontent.com/62321785/87082769-b2714d80-c255-11ea-8bfc-f5bfcc80da5c.png)
+![1](https://user-images.githubusercontent.com/62321785/87149235-0e7db580-c2da-11ea-9e97-a3da779ccce4.png)
+![2](https://user-images.githubusercontent.com/62321785/87149239-0faee280-c2da-11ea-815a-30d8a20c87fb.png)
+![3](https://user-images.githubusercontent.com/62321785/87149246-1178a600-c2da-11ea-90af-63bcafb2e9c1.png)
+![4](https://user-images.githubusercontent.com/62321785/87149252-12a9d300-c2da-11ea-8b7b-c9d56e0cf864.png)
+![6](https://user-images.githubusercontent.com/62321785/87149259-163d5a00-c2da-11ea-9b4e-2ef0366d55f2.png)
+![7 1](https://user-images.githubusercontent.com/62321785/87149263-18071d80-c2da-11ea-8911-5b6f2d82e2eb.png)
+![8](https://user-images.githubusercontent.com/62321785/87149285-23f2df80-c2da-11ea-923c-754c1db6ed99.png)
+![11](https://user-images.githubusercontent.com/62321785/87149287-25bca300-c2da-11ea-8b6d-cbf9177357fd.png)
+![12](https://user-images.githubusercontent.com/62321785/87149289-26edd000-c2da-11ea-9ef1-2d75e9cb8873.png)
+![13](https://user-images.githubusercontent.com/62321785/87149292-281efd00-c2da-11ea-9d9d-6ded4a9fc3b2.png)
+![14](https://user-images.githubusercontent.com/62321785/87149296-29e8c080-c2da-11ea-9445-d3809946d173.png)
+![15](https://user-images.githubusercontent.com/62321785/87149299-2b19ed80-c2da-11ea-91c9-e0363ffda825.png)
+![16](https://user-images.githubusercontent.com/62321785/87149305-2ce3b100-c2da-11ea-83e4-1a44a611eab5.png)
+![17](https://user-images.githubusercontent.com/62321785/87149308-2ead7480-c2da-11ea-874a-ae181d47dd25.png)
+![18](https://user-images.githubusercontent.com/62321785/87149315-310fce80-c2da-11ea-8b38-ac1332571ac6.png)
+![19](https://user-images.githubusercontent.com/62321785/87149320-32d99200-c2da-11ea-8aa5-bdc27a97aefd.png)
+![20 baru](https://user-images.githubusercontent.com/62321785/87149326-34a35580-c2da-11ea-8b79-9bb753eaced0.png)
+![21](https://user-images.githubusercontent.com/62321785/87149333-366d1900-c2da-11ea-8171-8a1d71765e49.png)
+![23 2](https://user-images.githubusercontent.com/62321785/87149346-3a00a000-c2da-11ea-80a2-6e516214737b.png)
+![25](https://user-images.githubusercontent.com/62321785/87149355-3cfb9080-c2da-11ea-97aa-5e857df04dee.png)
+![26 1](https://user-images.githubusercontent.com/62321785/87149358-3f5dea80-c2da-11ea-96e8-af6a4661ae52.png)
+![27](https://user-images.githubusercontent.com/62321785/87149365-4127ae00-c2da-11ea-8d75-565cc2e6a70e.png)
+![28](https://user-images.githubusercontent.com/62321785/87149367-42f17180-c2da-11ea-9127-532bc87947f2.png)
+![29](https://user-images.githubusercontent.com/62321785/87149371-44229e80-c2da-11ea-98e4-170989cd18d3.png)
+![30](https://user-images.githubusercontent.com/62321785/87149373-4553cb80-c2da-11ea-86ba-8df18092ab27.png)
+![31](https://user-images.githubusercontent.com/62321785/87149377-4684f880-c2da-11ea-9d31-5476fe6e00ae.png)
+![32](https://user-images.githubusercontent.com/62321785/87149201-0291f380-c2da-11ea-885f-8a51140f3ea8.png)
+![33](https://user-images.githubusercontent.com/62321785/87149204-04f44d80-c2da-11ea-9ac0-419e41aad020.png)
+![login supe baru](https://user-images.githubusercontent.com/62321785/87149210-07ef3e00-c2da-11ea-9bdc-80946980a273.png)
+![register super baru](https://user-images.githubusercontent.com/62321785/87149220-0aea2e80-c2da-11ea-8418-2a6cfe403ef2.png)
 
-6. 
-![4](https://user-images.githubusercontent.com/62321785/87082784-b7ce9800-c255-11ea-8a50-fbe9d559db9f.png)
-
-7. 
-![gambar](https://user-images.githubusercontent.com/62321785/87084680-d4200400-c258-11ea-96d3-5f1d260a1b36.png)
-![6](https://user-images.githubusercontent.com/62321785/87082795-bbfab580-c255-11ea-8b2c-3c930fdd1d83.png)
-
-![gambar](https://user-images.githubusercontent.com/62321785/87084436-6d024f80-c258-11ea-82a6-c329fe1d2bca.png)
-![8](https://user-images.githubusercontent.com/62321785/87082813-c0bf6980-c255-11ea-9b07-1eb3cfe9e279.png)
-![9](https://user-images.githubusercontent.com/62321785/87082819-c321c380-c255-11ea-95b3-4fdd86fb3cfd.png)
-![10](https://user-images.githubusercontent.com/62321785/87082828-c5841d80-c255-11ea-94ad-3218e70d8195.png)
-![11](https://user-images.githubusercontent.com/62321785/87082837-c7e67780-c255-11ea-894d-7e9fe1f0be83.png)
-![12](https://user-images.githubusercontent.com/62321785/87082845-c9b03b00-c255-11ea-9d4c-07ac25719091.png)
-![13](https://user-images.githubusercontent.com/62321785/87082850-cb79fe80-c255-11ea-9f46-ba9da511582b.png)
-![14](https://user-images.githubusercontent.com/62321785/87082852-cd43c200-c255-11ea-8943-d662ba5faa97.png)
-![15](https://user-images.githubusercontent.com/62321785/87082862-ce74ef00-c255-11ea-8f10-6aadccdbd16e.png)
-![16](https://user-images.githubusercontent.com/62321785/87082871-d16fdf80-c255-11ea-83ec-1cade2fcdba5.png)
-![17](https://user-images.githubusercontent.com/62321785/87082709-a1c0d780-c255-11ea-9175-a39b82ec05da.png)
-![18](https://user-images.githubusercontent.com/62321785/87082720-a5545e80-c255-11ea-8709-13e7d8a78cd1.png)
-![19](https://user-images.githubusercontent.com/62321785/87082735-a8e7e580-c255-11ea-9b59-0410bd15efbd.png)

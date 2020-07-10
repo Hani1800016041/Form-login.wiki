@@ -121,21 +121,32 @@
 
 28. Kemudian pada folder Model membuat file M_user.php dan kodingnya sebagai berikut
 
-![29](https://user-images.githubusercontent.com/62321785/87149371-44229e80-c2da-11ea-98e4-170989cd18d3.png)
+![28](https://user-images.githubusercontent.com/62321785/87160024-79d08300-c2ec-11ea-8401-78653c2a5f21.png)
 
 29. Selanjutnya membuat koding validasi
 
-![30](https://user-images.githubusercontent.com/62321785/87149373-4553cb80-c2da-11ea-86ba-8df18092ab27.png)
+![29](https://user-images.githubusercontent.com/62321785/87149371-44229e80-c2da-11ea-98e4-170989cd18d3.png)
+
 
 30. Pada koneksi.php adalah untuk menyambungkan kedatabase
 
+![30](https://user-images.githubusercontent.com/62321785/87149373-4553cb80-c2da-11ea-86ba-8df18092ab27.png)
+
+
+31. Kemudian untuk mencobanya yaitu masukkan data pada register
+
+
 ![31](https://user-images.githubusercontent.com/62321785/87149377-4684f880-c2da-11ea-9d31-5476fe6e00ae.png)
 
+32. Kemudian masuk dengan data yang tadi telah dibuat
+
 ![32](https://user-images.githubusercontent.com/62321785/87149201-0291f380-c2da-11ea-885f-8a51140f3ea8.png)
+
+33. Dan berhasil login
+    Apabila email atau yang dimasukkan salah maka akan muncul pemberitahuan email salah.
+
 ![33](https://user-images.githubusercontent.com/62321785/87149204-04f44d80-c2da-11ea-9ac0-419e41aad020.png)
-![login supe baru](https://user-images.githubusercontent.com/62321785/87149210-07ef3e00-c2da-11ea-9bdc-80946980a273.png)
 
-
-![34](https://user-images.githubusercontent.com/62321785/87150677-bb593200-c2dc-11ea-8cfa-24b2b0ebd538.png)
-
+34. Dan apabila telah melakukan registrasi maka data akan muncul pada database.
+![final](https://user-images.githubusercontent.com/62321785/87160020-7806bf80-c2ec-11ea-92cf-eb5abd4060bd.png)
 

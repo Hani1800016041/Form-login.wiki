@@ -40,4 +40,7 @@
 ![33](https://user-images.githubusercontent.com/62321785/87149204-04f44d80-c2da-11ea-9ac0-419e41aad020.png)
 ![login supe baru](https://user-images.githubusercontent.com/62321785/87149210-07ef3e00-c2da-11ea-9bdc-80946980a273.png)
 ![register super baru](https://user-images.githubusercontent.com/62321785/87149220-0aea2e80-c2da-11ea-8418-2a6cfe403ef2.png)
+![gambar](https://user-images.githubusercontent.com/62321785/87149922-53561c00-c2db-11ea-8a4c-046e9de74326.png)
+![34](https://user-images.githubusercontent.com/62321785/87150677-bb593200-c2dc-11ea-8cfa-24b2b0ebd538.png)
+
 
